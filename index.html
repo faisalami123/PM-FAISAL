@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<button id="langToggle">🌐 English / বাংলা</button>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>Health Guide</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🩺 Health Guide</h1>
+    <p>আপনার সমস্যার প্রাথমিক ধারণা নিন</p>
+    
+    <button id="themeToggle">🌙 Dark Mode</button>
+  </header>
+
+  <nav class="navbar">
+    <div class="menu-icon" onclick="toggleMenu()">☰</div>
+    <div id="sideMenu" class="side-menu">
+      <span class="close-btn" onclick="toggleMenu()">❌</span>
+      <a href="#" onclick="showHome(); toggleMenu()">Home</a>
+      <a href="#" onclick="showSymptoms(); toggleMenu()">Symptom Checker</a>
+      <a href="#" onclick="showFirstAid(); toggleMenu()">Home Care</a>
+      <a href="#" onclick="showCategories(); toggleMenu()">Categories</a>
+      <a href="#" onclick="showAbout(); toggleMenu()">About</a>
+    </div>
+    <div class="search-icon"> <input type="text" id="searchBox" placeholder="Search symptoms..."> <button onclick="searchSymptom()">Search</button> 
+    </div>
+  </nav>
+  
+
+  <main>
+        <section id="content">
+          <div class="home">
+            <img src="home.jpg" alt="Health Guide" class="home-img">
+            <h2>স্বাগতম Health Guide এ</h2>
+            <p>আপনার সমস্যার প্রাথমিক ধারণা নিন</p>
+          </div>
+        </section>
+      </main>
+      
+    <section id="content"></section>
+  </main>
+
+  <footer>
+    ⚠️ এই অ্যাপটি চিকিৎসকের বিকল্প নয়
+  </footer>
+
+  <!-- data.js আগে -->
+  <script src="data.js"></script>
+  <!-- script.js পরে -->
+  <script src="script.js"></script>
+</body>
+</html>

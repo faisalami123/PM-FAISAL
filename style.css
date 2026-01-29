@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@500&family=Poppins:wght@400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #e0f7fa; /* health-related হালকা নীল */
+  color: #333;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Dark Mode */
+body.dark {
+  background: #121212;
+  color: #eee;
+}
+body.dark header {
+  background: #333;
+}
+body.dark .symptom-btn {
+  background: #444;
+  color: #eee;
+}
+
+/* Header */
+header {
+  background: #2b7cff;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+header h1 {
+  font-family: 'Baloo Da 2', cursive;
+  animation: fadeInDown 1s ease;
+}
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Logo */
+.logo {
+  text-align: center;
+  font-size: 42px;
+  font-weight: bold;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #2b7cff, #ff6f61);
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 10px;
+}
+.navbar a {
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+.navbar a:hover {
+  background: rgba(255,255,255,0.2);
+  color: #fff200;
+}
+
+/* Side Menu */
+.side-menu {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #2b7cff;
+  overflow-x: hidden;
+  transition: 0.4s;
+  padding-top: 60px;
+}
+.side-menu a {
+  padding: 10px 20px;
+  text-decoration: none;
+  font-size: 18px;
+  color: white;
+  display: block;
+}
+.side-menu.show {
+  width: 250px;
+}
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 22px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Search */
+.search-icon input {
+  margin-left: 5px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+/* Content */
+#content {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+.symptom-btn {
+  display: inline-block;
+  margin: 8px;
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  background: #2b7cff;
+  color: white;
+  cursor: pointer;
+}
+.symptom-btn:hover {
+  background: #1f5fd1;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  font-size: 16px;
+  font-family: 'Baloo Da 2', cursive;
+  padding: 20px;
+  opacity: 0.8;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #f1f1f1;
+  color: #ff3333;
+}
+
+/* Home Grid */
+.home-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+.home-card {
+  background: #f9f9f9;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+.home-card:hover {
+  transform: translateY(-5px);
+}
+.home-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.home-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  background: #2b7cff;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+.home-btn:hover {
+  background: #1f5fd1;
+}
